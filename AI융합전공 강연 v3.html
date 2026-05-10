@@ -1,0 +1,2444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>인공지능융합전공 강연 — 은평대전 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,600;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+
+<script type="application/json" id="speaker-notes">
+[
+  "안녕하세요! 오늘 저랑 함께 약 50분 동안 인공지능융합전공에 대해 이야기 나눠볼 거예요. 저는 이 전공에 재학 중인 학생이에요. 학교 홍보 영상 같은 게 아니라, 실제로 다니면서 느낀 걸 솔직하게 말씀드려 볼게요. 편하게 들어주시고, 질문 있으면 언제든지 손 들어도 돼요. 오늘 강연 끝나고 Q&A도 있으니까 뭐든 물어봐요.",
+
+  "화면에 보이는 단어들 말고도 여러분 머릿속에 떠오르는 게 있을 거예요. 자유롭게 외쳐봐도 좋아요, 틀린 답 없으니까요! (2~3명 답을 받고 호응해요) 맞아요, 그 모든 게 다 AI예요. 그런데 오늘 제가 소개할 건 그 AI를 단순히 쓰는 게 아니라, 직접 만들고 응용하는 전공이에요. 모두 감 잡으셨죠? 그럼 시작해볼게요.",
+
+  "사실 여러분 모두 매일 AI를 쓰고 있어요. 유튜브에서 다음 영상이 자동으로 추천되는 거, 스마트폰 카메라가 얼굴을 인식해서 자동으로 보정해주는 거, 음악 앱이 내 취향에 맞는 노래를 추천해주는 거. 이게 다 AI예요. 자, 여기 화면에 있는 8가지 중에서 오늘 하나라도 안 쓴 사람 있어요? (반응 보고) 거의 없죠? 그만큼 AI는 이미 우리 일상의 모든 곳에 들어와 있어요. 그렇다면 이걸 만드는 사람이 되는 건 어떤 의미일까요? 이제 그 이야기를 본격적으로 시작해볼게요.",
+
+  "이 전공의 핵심은 딱 한 문장이에요. AI 기술로 진짜 문제를 풀어내는 곳. 그냥 모델 만드는 법만 배우는 게 아니라, 누구를 위해서, 어디에 쓸지까지 함께 고민해요. 이 전공은 2019년에 국내 최초로 AI만을 위한 융합전공으로 시작됐어요. 그래서 커리큘럼이 꽤 독특하게 설계되어 있어요. 조금 있다가 구체적으로 보여드릴게요.",
+
+  "흔히 그거 컴공이랑 다른 거야? 라고 물어보시는데요, 달라요! 컴퓨터공학은 SW 시스템 전반과 깊은 코딩에 집중하고, 순수 AI학과는 AI 모델 자체의 이론·성능에 더 집중해요. 우리 전공은 AI 기술은 단단히 배우되, 그걸 인문·예술·의료·경영 같은 다른 분야에 어떻게 적용할지에 집중해요. 코딩만 하는 곳이 아니라는 거, 오늘 여러 번 강조할 거예요.",
+
+  "이 슬라이드가 오늘의 핵심이에요. AI는 이미 모든 분야로 뻗어가고 있잖아요. 영상 편집, 병원 진단, 음악 작곡, 스타트업 창업까지. 그 AI와 각 분야를 다리 놓는 사람, 그게 우리 전공에서 키우려는 사람이에요. 지금 관심 있는 분야가 뭔지 생각해봐요. 그 분야에 AI를 얹으면 어떤 일이 생길지 상상해보세요.",
+
+  "그럼 실제로 학생들은 어떤 걸 만들고 있을까요? 이건 우리 전공 학생들이 실제로 진행한 프로젝트 사례예요. 첫 번째는 반려묘 표정 분석 앱이에요. 컴퓨터 비전 기술로 고양이의 표정과 자세를 학습시켜서 기분을 추측해주는 앱이에요. 좋아하는 것에서 출발한 거죠. 두 번째는 AI 시 작가 플랫폼인데, 감정 단어를 입력하면 그에 맞는 시를 써주는 거예요. 문학과 AI를 연결한 시도예요. 세 번째는 청각장애인을 위한 수어 번역기예요. 사회 문제를 기술로 풀어낸 사례죠. 보시는 것처럼, 같은 AI 기술도 어디에 쓰느냐에 따라 완전히 다른 가치를 만들어요.",
+
+  "테크 트랙은 AI를 직접 설계하고 만드는 능력을 키우는 길이에요. 프로그래밍 기초부터 시작해서 딥러닝, 자연어처리, 컴퓨터비전, 생성형 AI까지 단계적으로 배워요. 처음에 코딩 한 번도 안 해봤어도 괜찮아요, 1학년 때 기초부터 같이 시작하니까요. 이게 어떻게 작동하지? 라는 호기심만 있으면 충분히 따라올 수 있어요.",
+
+  "휴먼 트랙은 AI를 사람과 사회에 잘 닿게 하는 길이에요. 사용자 경험 디자인, 메타버스, AI 스토리텔링, 데이터 기반 마케팅 같은 과목들이 있어요. 미술·디자인에 관심 있거나, 사람과 기술의 관계를 탐구하고 싶은 분들한테 딱 맞는 코스예요. 테크 트랙이랑 완전히 분리된 게 아니라, 두 트랙을 자유롭게 섞어서 들을 수 있어요.",
+
+  "그럼 지금부터가 중요해요. 대학 와서 잘하려면 지금부터 뭘 하면 좋을까요? 거창한 게 아니에요. AI 도구를 직접 써보고, 관심 분야를 탐구하고, 작은 프로젝트 경험을 쌓으면 돼요. 코딩을 완벽히 배워야 하는 게 아니라, 뭔가를 만들어봤다는 경험 자체가 큰 자산이에요. 지금 당장 오늘부터 할 수 있는 것들이에요.",
+
+  "수업 외에 하는 활동도 꽤 다양해요. 해외 SW 챌린지, 국제 학회 참가, 일본 대학과 공동 워크숍 같은 글로벌 경험도 있고요. AI 편향 분석 대회처럼 사회 문제를 AI로 풀어보는 연구 대회도 있어요. 게임사·방송사 탐방, 지역사회 청소년 AI 멘토링 같은 경험도 할 수 있어요. 수업에서 배운 걸 실제로 써보는 기회가 많아요.",
+
+  "그럼 4년 동안 어떻게 성장해 나가는지 한눈에 보여드릴게요. 1학년 때는 기초를 다져요. 파이썬 프로그래밍, 기초 수학, 그리고 처음으로 팀 프로젝트를 경험하게 돼요. 2학년에는 머신러닝 핵심을 배우면서 본인이 어느 트랙으로 갈지 탐색하게 돼요. 3학년이 가장 알찬 시기인데, 딥러닝, NLP, 컴퓨터 비전 같은 전문 과목들을 배우면서 인턴십이나 국제 대회에도 나가요. 4학년에는 캡스톤 디자인으로 큰 졸업 작품을 만들고, 취업·창업·대학원 중에서 진로를 결정해요. 1학년 때 코딩 처음 해본 친구가 4학년이 되면 충분히 멋진 작품을 만들어내요. 정말이에요.",
+
+  "졸업 후 진로는 크게 두 방향이에요. 테크 쪽으로 가면 AI 엔지니어, 머신러닝 연구자, 데이터 사이언티스트 같은 길이 열려요. 휴먼 쪽으로 가면 AI 서비스 기획자, UX 디자이너, 콘텐츠 프로듀서, 스타트업 창업 같은 길도 있어요. 아직 뭘 하고 싶은지 모르겠다는 분들한테 오히려 좋은 전공이에요. 입학 후 탐구하면서 찾아가도 되거든요.",
+
+  "그럼 이 전공이 어떤 친구한테 잘 맞냐고 물어보시면요. 코딩을 한 번도 안 해봐도 괜찮아요, 정말요. 왜 이렇게 작동하지? 라는 호기심이 있고, 수학·과학을 무서워하지 않으면 충분해요. 기술로 사회나 예술 문제를 풀어보고 싶다거나, 이과·문과 한쪽에 갇히기 싫다면 딱이에요. 잘하는 것보다 하려는 의지가 더 중요해요.",
+
+  "짧게 오늘 내용 복습하고 가요! 손 들어서 답해주세요. 정답을 맞히려는 게 아니라 오늘 이야기가 얼마나 잘 전달됐는지 확인하는 거예요. 틀려도 전혀 괜찮으니 솔직하게 답해줄수록 좋아요. 손 들어 답하게 하고 작은 호응 주세요.",
+
+  "오늘 강연을 들으시고 더 궁금한 점이 있다면 은평대전 네이버 카페에서 질문 남겨주세요. 다른 친구들의 질문도 함께 볼 수 있고, 강연 자료도 공유되어 있어요. 카페에 가입하시면 멘토들이 답변해드릴 거예요. 친구들과 함께 정보를 나누는 좋은 공간이니까 꼭 활용해보세요.",
+
+  "오늘 50분 함께해줘서 고마워요! AI는 이미 모든 분야의 언어가 되고 있어요. 그 언어를 가장 넓게, 가장 다양한 방식으로 쓸 수 있는 전공이 인공지능융합전공이에요. 궁금한 거 있으면 뭐든 물어봐요. 어려운 질문일수록 환영이에요. 모르는 건 솔직히 모른다고 답할 거예요."
+]
+</script>
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    /* ── 따뜻하고 밝은 팔레트 ── */
+    --orange:   #29ABE2;
+    --yellow:   #FFD166;
+    --teal:     #06C49A;
+    --coral:    #FF8FA3;
+    --purple:   #7B9ED9;
+
+    --warm-dark:  #0A1E3C;
+    --warm-mid:   #1A3A5C;
+    --warm-text:  #0D2340;
+    --warm-sub:   #4A6A8A;
+    --warm-light: #E8F4FC;
+    --warm-white: #F5FAFF;
+    --off-warm:   #EBF5FB;
+
+    /* ── 폰트 크기 (pt → px, 1pt = 1.333px) ── */
+    --t-hero:   133px;  /* ~100pt */
+    --t-title:   93px;  /* ~70pt  */
+    --t-sub:     67px;  /* ~50pt  */
+    --t-body:    53px;  /* ~40pt  */
+    --t-small:   40px;  /* ~30pt  */
+
+    /* ── 간격 ── */
+    --px: 110px;
+    --pt: 100px;
+    --pb: 90px;
+
+    --font-kr: 'Noto Sans KR', sans-serif;
+    --font-en: 'DM Sans', sans-serif;
+  }
+
+  body { background: #222; font-family: var(--font-kr); }
+
+  section {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ════════════════════════════
+     SLIDE 1 — COVER
+  ════════════════════════════ */
+  #s1 {
+    background: linear-gradient(135deg, #EBF8FF 0%, #CCE9F7 60%, #B3DDEF 100%);
+  }
+
+  #s1 .deco-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(0);
+  }
+
+  #s1 .blob1 {
+    width: 520px; height: 520px;
+    right: 80px; top: -80px;
+    background: #29ABE2;
+    border-radius: 60% 40% 55% 45% / 45% 55% 45% 55%;
+    opacity: 0.18;
+  }
+  #s1 .blob2 {
+    width: 360px; height: 360px;
+    right: 250px; bottom: 40px;
+    background: #FFD166;
+    border-radius: 40% 60% 45% 55% / 55% 45% 55% 45%;
+    opacity: 0.35;
+  }
+  #s1 .blob3 {
+    width: 200px; height: 200px;
+    left: 60px; bottom: 60px;
+    background: var(--teal);
+    border-radius: 50%;
+    opacity: 0.12;
+  }
+
+  #s1 .content {
+    position: absolute;
+    left: var(--px);
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 1380px;
+  }
+
+  #s1 .event-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: white;
+    border-radius: 50px;
+    padding: 14px 32px;
+    margin-bottom: 52px;
+    box-shadow: 0 4px 20px rgba(255,107,53,0.2);
+  }
+
+  #s1 .eb-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: #29ABE2;
+    animation: blink 2s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%,100% { opacity:1; transform:scale(1); }
+    50%      { opacity:0.5; transform:scale(0.7); }
+  }
+
+  #s1 .eb-text {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--warm-text);
+  }
+
+  #s1 .headline {
+    font-size: var(--t-hero);
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--warm-dark);
+    margin-bottom: 36px;
+    letter-spacing: -0.025em;
+  }
+  #s1 .headline .nowrap { white-space: nowrap; }
+
+  #s1 .headline .hl { color: var(--orange); }
+
+  #s1 .sub {
+    font-size: var(--t-sub);
+    font-weight: 400;
+    color: var(--warm-sub);
+    margin-bottom: 56px;
+  }
+
+  #s1 .presenter {
+    font-size: var(--t-small);
+    color: var(--warm-sub);
+    font-weight: 500;
+  }
+
+  #s1 .deco-right {
+    position: absolute;
+    right: var(--px);
+    top: 50%;
+    transform: translateY(-50%);
+    width: 400px;
+    height: 400px;
+    background: #29ABE2;
+    border-radius: 40% 60% 50% 50% / 45% 45% 55% 55%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 80px rgba(41,171,226,0.35);
+  }
+
+  #s1 .deco-ai {
+    font-family: var(--font-en);
+    font-size: 110px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: -0.04em;
+  }
+
+  /* ════════════════════════════
+     SLIDE 2 — ICE BREAKING
+  ════════════════════════════ */
+  #s2 {
+    background: #F0F8FF;
+  }
+
+  #s2 .big-q {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-en);
+    font-size: 480px;
+    font-weight: 900;
+    color: #29ABE2;
+    opacity: 0.25;
+    line-height: 1;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  #s2 .center-text {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  #s2 .center-q {
+    font-size: 120px;
+    font-weight: 900;
+    color: #0A1E3C;
+    white-space: nowrap;
+  }
+
+  #s2 .center-sub {
+    font-size: var(--t-small);
+    color: var(--warm-sub);
+    margin-top: 16px;
+  }
+
+  .wchip {
+    position: absolute;
+    border-radius: 50px;
+    font-weight: 700;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-kr);
+    font-size: var(--t-small);
+    padding: 16px 32px;
+  }
+
+  .wc-fill   { background: #29ABE2; color: white; }
+  .wc-yellow { background: var(--yellow); color: var(--warm-dark); }
+  .wc-teal   { background: var(--teal);   color: white; }
+  .wc-outline{ background: white; border: 3px solid #29ABE2; color: #29ABE2; }
+  .wc-soft   { background: var(--off-warm); color: var(--warm-text); border: 2px solid #F0DDD0; }
+
+  /* ════════════════════════════
+     SLIDE 3 — DEFINITION
+  ════════════════════════════ */
+  #s3 {
+    background: #29ABE2;
+  }
+
+  #s3 .deco-circle-bg {
+    position: absolute;
+    right: -150px; top: -150px;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+  }
+
+  #s3 .deco-circle-sm {
+    position: absolute;
+    right: 100px; bottom: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+
+  #s3 .inner {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 50%; transform: translateY(-50%);
+  }
+
+  #s3 .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    border-radius: 40px;
+    padding: 12px 28px;
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: white;
+    margin-bottom: 40px;
+  }
+
+  #s3 .def-main {
+    font-size: 80px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.25;
+    margin-bottom: 56px;
+  }
+
+  #s3 .def-sub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  #s3 .def-sub {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: var(--t-body);
+    color: rgba(255,255,255,0.85);
+    line-height: 1.5;
+  }
+
+  #s3 .def-sub-dot {
+    flex-shrink: 0;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: white;
+    margin-top: 20px;
+    opacity: 0.7;
+  }
+
+  #s3 .since-badge {
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+    background: white;
+    border-radius: 24px;
+    padding: 24px 48px;
+    text-align: center;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+  }
+
+  #s3 .since-yr {
+    font-family: var(--font-en);
+    font-size: 72px;
+    font-weight: 800;
+    color: #29ABE2;
+    line-height: 1;
+  }
+
+  #s3 .since-text {
+    font-size: var(--t-small);
+    color: var(--warm-sub);
+    margin-top: 8px;
+  }
+
+  /* ════════════════════════════
+     SLIDE 4 — COMPARISON
+  ════════════════════════════ */
+  #s4 {
+    background: var(--warm-white);
+  }
+
+  #s4 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s4 .s-tag {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 16px;
+  }
+
+  #s4 .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  #s4 .cmp-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 290px; bottom: 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+  }
+
+  #s4 .cmp-card {
+    background: white;
+    border-radius: 28px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border: 3px solid #F0E0D0;
+    overflow: hidden;
+  }
+
+  #s4 .cmp-card.video-card {
+    align-items: center;
+    justify-content: center;
+  }
+
+  #s4 .c-video {
+    height: 100%;
+    width: auto;
+    max-width: 480px;
+    aspect-ratio: 9 / 16;
+    display: block;
+    border-radius: 18px;
+    object-fit: contain;
+    background: #000;
+  }
+
+  #s4 .cmp-card.hero {
+    background: #29ABE2;
+    border-color: #29ABE2;
+  }
+
+  #s4 .cmp-card {
+    position: relative;
+    cursor: pointer;
+  }
+
+  #s4 .answer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+    font-family: var(--font-en);
+    z-index: 10;
+  }
+
+  #s4 .cmp-card[data-answer="fake"] .answer-overlay.show {
+    background: rgba(220, 53, 69, 0.9);
+    display: flex;
+  }
+
+  #s4 .cmp-card[data-answer="real"] .answer-overlay.show {
+    background: rgba(40, 167, 69, 0.9);
+    display: flex;
+  }
+
+  #s4 .cmp-card .c-tag {
+    font-family: var(--font-en);
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--warm-sub);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  #s4 .cmp-card.hero .c-tag { color: rgba(255,255,255,0.7); }
+
+  #s4 .cmp-card .c-name {
+    font-size: var(--t-sub);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.2;
+  }
+
+  #s4 .cmp-card.hero .c-name { color: white; }
+
+  #s4 .cmp-card .c-focus {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--warm-text);
+    background: var(--off-warm);
+    padding: 16px 24px;
+    border-radius: 14px;
+  }
+
+  #s4 .cmp-card.hero .c-focus {
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+
+  #s4 .cmp-card .c-desc {
+    font-size: 36px;
+    color: var(--warm-sub);
+    line-height: 1.65;
+    flex: 1;
+  }
+
+  #s4 .cmp-card.hero .c-desc { color: rgba(255,255,255,0.85); }
+
+  #s4 .cmp-badge {
+    display: inline-block;
+    background: white;
+    color: #29ABE2;
+    font-size: var(--t-small);
+    font-weight: 900;
+    padding: 12px 28px;
+    border-radius: 50px;
+    align-self: flex-start;
+  }
+
+  /* ════════════════════════════
+     SLIDE 4B — COMPARISON
+  ════════════════════════════ */
+  #s4b {
+    background: var(--warm-white);
+  }
+
+  #s4b .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s4b .s-tag {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 16px;
+  }
+
+  #s4b .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  #s4b .cmp-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 310px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 28px;
+  }
+
+  #s4b .cmp-card {
+    background: white;
+    border-radius: 28px;
+    padding: 52px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border: 3px solid #F0E0D0;
+    overflow: hidden;
+  }
+
+  #s4b .c-video {
+    height: auto;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 18px;
+    object-fit: cover;
+    background: #000;
+  }
+
+  #s4b .cmp-card.hero {
+    background: #29ABE2;
+    border-color: #29ABE2;
+  }
+
+  #s4b .cmp-card .c-tag {
+    font-family: var(--font-en);
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--warm-sub);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  #s4b .cmp-card.hero .c-tag { color: rgba(255,255,255,0.7); }
+
+  #s4b .cmp-card .c-name {
+    font-size: var(--t-sub);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.2;
+  }
+
+  #s4b .cmp-card.hero .c-name { color: white; }
+
+  #s4b .cmp-card .c-focus {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--warm-text);
+    background: var(--off-warm);
+    padding: 16px 24px;
+    border-radius: 14px;
+  }
+
+  #s4b .cmp-card.hero .c-focus {
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+
+  #s4b .cmp-badge {
+    display: inline-block;
+    background: white;
+    color: #29ABE2;
+    font-size: var(--t-small);
+    font-weight: 900;
+    padding: 12px 28px;
+    border-radius: 50px;
+    align-self: flex-start;
+  }
+
+  /* ════════════════════════════
+     SLIDE 5 — AI + X
+  ════════════════════════════ */
+  #s5 {
+    background: var(--warm-dark);
+  }
+
+  #s5 .left {
+    position: absolute;
+    left: var(--px);
+    top: var(--pt);
+    bottom: var(--pb);
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  #s5 .l-tag {
+    font-family: var(--font-en);
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--yellow);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  #s5 .l-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: white;
+    line-height: 1.15;
+  }
+
+  #s5 .l-desc {
+    font-size: var(--t-body);
+    color: rgba(255,255,255,0.6);
+    line-height: 1.65;
+  }
+
+  #s5 .l-cta {
+    display: inline-block;
+    background: #FFD166;
+    color: var(--warm-dark);
+    font-size: var(--t-small);
+    font-weight: 900;
+    padding: 20px 36px;
+    border-radius: 50px;
+    align-self: flex-start;
+  }
+
+  #s5 .orbit-wrap {
+    position: absolute;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 800px;
+    height: 800px;
+  }
+
+  #s5 .o-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px dashed rgba(255,255,255,0.1);
+  }
+
+  #s5 .o-ring-1 { inset: 0; }
+  #s5 .o-ring-2 { inset: 130px; }
+
+  #s5 .o-center {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    width: 170px; height: 170px;
+    border-radius: 50%;
+    background: #29ABE2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-en);
+    font-size: 72px;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 0 80px rgba(41,171,226,0.5);
+    z-index: 2;
+  }
+
+  .onode {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+  }
+
+  .onode-dot {
+    width: 76px; height: 76px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+
+  .onode-label {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .onode-sub {
+    font-size: 24px;
+    color: rgba(255,255,255,0.45);
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  /* ════════════════════════════
+     SLIDE 6 — TECH TRACK
+  ════════════════════════════ */
+  #s6 {
+    background: var(--warm-white);
+  }
+
+  #s6 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .track-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-size: var(--t-small);
+    font-weight: 700;
+    font-family: var(--font-en);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 20px;
+  }
+
+  .tp-tech  { background: #E8F6FC; color: #1185B5; }
+  .tp-human { background: #E8F4FC; color: #1A85B5; }
+
+  .track-title-big {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  .track-sub {
+    font-size: var(--t-small);
+    color: var(--warm-sub);
+  }
+
+  .t-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 320px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .tcell {
+    background: white;
+    border-radius: 24px;
+    padding: 36px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border: 2.5px solid var(--off-warm);
+  }
+
+  .tcell-num {
+    font-family: var(--font-en);
+    font-size: var(--t-small);
+    font-weight: 800;
+    color: var(--orange);
+    opacity: 0.4;
+  }
+
+  .tcell-name {
+    font-size: 50px;
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.3;
+    flex: 1;
+  }
+
+  .tcell-desc {
+    font-size: 30px;
+    color: var(--warm-sub);
+    line-height: 1.5;
+  }
+
+  /* ════════════════════════════
+     SLIDE 7 — HUMAN TRACK
+  ════════════════════════════ */
+  #s7 {
+    background: #F0F8FF;
+  }
+
+  #s7 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s7 .t-grid .tcell { background: white; }
+  #s7 .tcell-num { color: var(--orange); }
+
+  .mix-bar {
+    position: absolute;
+    bottom: var(--pb);
+    left: var(--px); right: var(--px);
+    background: var(--warm-dark);
+    border-radius: 20px;
+    padding: 28px 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mix-bar .mb-text {
+    font-size: var(--t-body);
+    font-weight: 700;
+    color: white;
+  }
+
+  .mb-chips {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .mb-chip {
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-size: var(--t-small);
+    font-weight: 700;
+    font-family: var(--font-en);
+  }
+
+  .mb-chip.t { background: #29ABE2; color: white; }
+  .mb-chip.h { background: var(--orange); color: white; }
+  .mb-plus { font-size: 44px; color: rgba(255,255,255,0.3); font-weight: 700; }
+
+  /* ════════════════════════════
+     SLIDE 8 — 중고등 준비
+  ════════════════════════════ */
+  #s8 {
+    background: linear-gradient(135deg, #F0F8FF 0%, #D6EDFA 100%);
+  }
+
+  #s8 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  .prep-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 350px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 30px;
+    overflow: hidden;
+  }
+
+  .prep-card {
+    background: white;
+    border-radius: 24px;
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 2.5px solid var(--off-warm);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .prep-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .prep-card:nth-child(1)::before { background: #29ABE2; }
+  .prep-card:nth-child(2)::before { background: var(--yellow); }
+  .prep-card:nth-child(3)::before { background: var(--teal); }
+  .prep-card:nth-child(4)::before { background: var(--coral); }
+  .prep-card:nth-child(5)::before { background: var(--purple); }
+  .prep-card:nth-child(6)::before { background: #1A85B5; }
+
+  .prep-icon {
+    font-size: 44px;
+    line-height: 1;
+  }
+
+  .prep-title {
+    font-size: 60px;
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.3;
+  }
+
+  .prep-desc {
+    font-size: 28px;
+    color: var(--warm-sub);
+    line-height: 1.5;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  /* ════════════════════════════
+     SLIDE 9 — ACTIVITIES
+  ════════════════════════════ */
+  #s9 {
+    background: var(--warm-white);
+  }
+
+  #s9 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  .act-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 300px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    overflow: hidden;
+  }
+
+  .act-col {
+    background: white;
+    border-radius: 24px;
+    padding: 36px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border: 2.5px solid var(--off-warm);
+    overflow: hidden;
+  }
+
+  .act-col-hdr {
+    padding-bottom: 24px;
+    border-bottom: 2.5px solid var(--off-warm);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .act-col-tag {
+    font-family: var(--font-en);
+    font-size: var(--t-small);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .act-col-name {
+    font-size: var(--t-sub);
+    font-weight: 900;
+    color: var(--warm-dark);
+  }
+
+  .act-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .act-dot {
+    flex-shrink: 0;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    margin-top: 18px;
+  }
+
+  .act-text {
+    font-size: var(--t-small);
+    color: var(--warm-text);
+    line-height: 1.6;
+  }
+
+  .act-ph {
+    display: none;
+    margin-top: auto;
+    background: var(--off-warm);
+    border-radius: 14px;
+    height: 90px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: var(--warm-sub);
+    font-family: var(--font-en);
+  }
+
+  /* ════════════════════════════
+     SLIDE 10 — CAREER
+  ════════════════════════════ */
+  #s10 {
+    background: var(--warm-dark);
+  }
+
+  #s10 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s10 .s-tag { color: var(--yellow); font-size: var(--t-small); font-weight: 700; margin-bottom: 14px; }
+  #s10 .s-title { font-size: var(--t-title); font-weight: 900; color: white; line-height: 1.1; }
+
+  .career-cols {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 310px; bottom: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .career-col {
+    border-radius: 24px;
+    padding: 48px 52px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .cc-tech  { background: rgba(41,171,226,0.1); border: 2px solid rgba(41,171,226,0.25); }
+  .cc-human { background: rgba(255,107,53,0.1); border: 2px solid rgba(255,107,53,0.25); }
+
+  .cc-head {
+    font-size: var(--t-sub);
+    font-weight: 900;
+  }
+
+  .cc-tech  .cc-head { color: #29ABE2; }
+  .cc-human .cc-head { color: var(--orange); }
+
+  .career-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .ctag {
+    padding: 14px 26px;
+    border-radius: 50px;
+    font-size: var(--t-small);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .cc-tech  .ctag { background: rgba(41,171,226,0.15); color: #29ABE2; }
+  .cc-human .ctag { background: rgba(255,107,53,0.15); color: var(--orange); }
+
+  .career-footer {
+    position: absolute;
+    bottom: var(--pb);
+    left: var(--px); right: var(--px);
+    text-align: center;
+    font-size: var(--t-small);
+    color: rgba(255,255,255,0.35);
+    font-style: italic;
+  }
+
+  /* ════════════════════════════
+     SLIDE 11 — PERSONA
+  ════════════════════════════ */
+  #s11 {
+    background: #F0F8FF;
+  }
+
+  #s11 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s11 .s-tag { color: var(--orange); font-size: var(--t-small); font-weight: 700; margin-bottom: 14px; }
+  #s11 .s-title { font-size: var(--t-title); font-weight: 900; color: var(--warm-dark); line-height: 1.1; }
+
+  .persona-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 300px; bottom: 180px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .pcard {
+    background: white;
+    border-radius: 24px;
+    padding: 44px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border-top: 6px solid #29ABE2;
+  }
+
+  .pcard:nth-child(2) { border-top-color: var(--teal); }
+  .pcard:nth-child(3) { border-top-color: var(--coral); }
+  .pcard:nth-child(4) { border-top-color: var(--purple); }
+
+  .pcard-icon { font-size: 60px; line-height: 1; }
+
+  .pcard-title {
+    font-size: 60px;
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.3;
+  }
+
+  .pcard-desc {
+    font-size: 30px;
+    color: var(--warm-sub);
+    line-height: 1.65;
+    flex: 1;
+  }
+
+  .courage-bar {
+    position: absolute;
+    bottom: var(--pb);
+    left: var(--px); right: var(--px);
+    background: #29ABE2;
+    border-radius: 20px;
+    padding: 28px 52px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .cb-icon { font-size: 48px; flex-shrink: 0; }
+
+  .cb-text {
+    font-size: var(--t-body);
+    font-weight: 700;
+    color: white;
+  }
+
+  /* ════════════════════════════
+     SLIDE 12 — QUIZ
+  ════════════════════════════ */
+  #s12 {
+    background: var(--warm-white);
+  }
+
+  #s12 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s12 .s-tag { color: var(--orange); font-size: var(--t-small); font-weight: 700; margin-bottom: 14px; }
+  #s12 .s-title { font-size: var(--t-title); font-weight: 900; color: var(--warm-dark); line-height: 1.1; }
+
+  .quiz-list {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 300px; bottom: var(--pb);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow: hidden;
+  }
+
+  .qitem {
+    background: white;
+    border-radius: 20px;
+    padding: 28px 48px;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    flex: 1;
+    cursor: pointer;
+    border: 2.5px solid var(--off-warm);
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .qitem:hover { border-color: #29ABE2; }
+  .qitem.on    { background: #EBF5FB; border-color: #29ABE2; }
+
+  .q-num {
+    font-family: var(--font-en);
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--orange);
+    opacity: 0.25;
+    flex-shrink: 0;
+    width: 80px;
+    text-align: right;
+  }
+
+  .q-body { flex: 1; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; text-align: center; }
+
+  .q-text {
+    font-size: var(--t-body);
+    font-weight: 700;
+    color: var(--warm-dark);
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .q-ans {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: #1A85B5;
+    opacity: 0;
+    transition: opacity 0.3s;
+    text-align: center;
+  }
+
+  .qitem.on .q-ans { opacity: 1; }
+
+  .q-badge {
+    flex-shrink: 0;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: #29ABE2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-en);
+    font-size: 40px;
+    font-weight: 900;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .qitem.on .q-badge { opacity: 1; }
+
+  .quiz-hint {
+    text-align: center;
+    font-size: 28px;
+    color: var(--warm-sub);
+    font-style: italic;
+    padding: 4px;
+    flex-shrink: 0;
+  }
+
+  /* ════════════════════════════
+     SLIDE 13 — CLOSING
+  ════════════════════════════ */
+  #s13 {
+    background: #29ABE2;
+  }
+
+  #s13 .deco-top {
+    position: absolute;
+    right: -120px; top: -120px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+  }
+
+  #s13 .deco-bot {
+    position: absolute;
+    left: -80px; bottom: -80px;
+    width: 380px; height: 380px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.07);
+  }
+
+  #s13 .close-wrap {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 50%; transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 52px;
+    text-align: center;
+  }
+
+  #s13 .close-quote {
+    font-size: 76px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.3;
+    max-width: 1400px;
+  }
+
+  #s13 .close-quote .hl {
+    background: rgba(255,255,255,0.25);
+    border-radius: 8px;
+    padding: 0 12px;
+  }
+
+  #s13 .qa-box {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    background: white;
+    border-radius: 28px;
+    padding: 36px 80px;
+    box-shadow: 0 12px 60px rgba(0,0,0,0.15);
+  }
+
+  #s13 .qa-label {
+    font-family: var(--font-en);
+    font-size: 90px;
+    font-weight: 800;
+    color: var(--orange);
+    line-height: 1;
+  }
+
+  #s13 .qa-sub {
+    font-size: var(--t-body);
+    color: var(--warm-sub);
+    line-height: 1.6;
+  }
+
+  #s13 .close-footer {
+    font-size: var(--t-small);
+    color: rgba(255,255,255,0.55);
+  }
+
+
+  /* ════════════════════════════
+     SLIDE 14 — COMPARISON
+  ════════════════════════════ */
+  #s14 {
+    background: var(--warm-white);
+  }
+
+  #s14 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s14 .s-tag {
+    font-size: var(--t-small);
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 16px;
+  }
+
+  #s14 .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  .cmp-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 310px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 28px;
+  }
+
+
+  /* ════════════════════════════
+     SLIDE 15 — AI IN DAILY LIFE
+  ════════════════════════════ */
+  #s15 {
+    background: var(--warm-white);
+  }
+
+  #s15 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s15 .s-tag {
+    color: #29ABE2;
+    font-size: var(--t-small);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  #s15 .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  .daily-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 320px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .daily-card {
+    background: white;
+    border-radius: 24px;
+    padding: 28px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 2.5px solid var(--off-warm);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .daily-icon {
+    font-size: 64px;
+    line-height: 1;
+  }
+
+  .daily-name {
+    font-size: 34px;
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.25;
+  }
+
+  .daily-desc {
+    font-size: 22px;
+    color: var(--warm-sub);
+    line-height: 1.5;
+  }
+
+  /* ════════════════════════════
+     SLIDE 16 — STUDENT PROJECTS
+  ════════════════════════════ */
+  #s16 {
+    background: linear-gradient(135deg, #1A3A5C 0%, #0A1E3C 100%);
+  }
+
+  #s16 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s16 .s-tag {
+    color: var(--yellow);
+    font-size: var(--t-small);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  #s16 .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: white;
+    line-height: 1.1;
+  }
+
+  .proj-grid {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 310px; bottom: var(--pb);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .proj-card {
+    background: rgba(255,255,255,0.06);
+    border-radius: 24px;
+    padding: 40px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border: 2px solid rgba(255,255,255,0.1);
+  }
+
+  .proj-tag {
+    font-family: var(--font-en);
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .proj-card:nth-child(1) .proj-tag { color: #29ABE2; }
+  .proj-card:nth-child(2) .proj-tag { color: var(--yellow); }
+  .proj-card:nth-child(3) .proj-tag { color: var(--teal); }
+
+  .proj-name {
+    font-size: 46px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.25;
+  }
+
+  .proj-desc {
+    display: none;
+  }
+
+  .proj-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+  }
+
+  .proj-mini {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.85);
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  /* ════════════════════════════
+     SLIDE 17 — A SEMESTER LOOK
+  ════════════════════════════ */
+  #s17 {
+    background: var(--warm-white);
+  }
+
+  #s17 .slide-header {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: var(--pt);
+  }
+
+  #s17 .s-tag {
+    color: #29ABE2;
+    font-size: var(--t-small);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  #s17 .s-title {
+    font-size: var(--t-title);
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.1;
+  }
+
+  .sem-flow {
+    position: absolute;
+    left: var(--px); right: var(--px);
+    top: 320px; bottom: var(--pb);
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .sem-step {
+    flex: 1;
+    background: white;
+    border-radius: 24px;
+    padding: 36px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border: 2.5px solid var(--off-warm);
+    position: relative;
+  }
+
+  .sem-step::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .sem-step:nth-child(1)::before { background: #29ABE2; }
+  .sem-step:nth-child(2)::before { background: var(--teal); }
+  .sem-step:nth-child(3)::before { background: var(--yellow); }
+  .sem-step:nth-child(4)::before { background: var(--coral); }
+
+  .sem-num {
+    font-family: var(--font-en);
+    font-size: 44px;
+    font-weight: 800;
+    color: var(--warm-sub);
+    opacity: 0.4;
+    line-height: 1;
+  }
+
+  .sem-name {
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--warm-dark);
+    line-height: 1.25;
+  }
+
+  .sem-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .sem-item {
+    font-size: 32px;
+    color: var(--warm-text);
+    line-height: 1.5;
+    padding-left: 16px;
+    position: relative;
+  }
+
+  .sem-item::before {
+    content: '·';
+    position: absolute;
+    left: 0;
+    color: #29ABE2;
+    font-weight: 900;
+  }
+
+  /* ════ ANIMATION SYSTEM ════ */
+  [data-anim] {
+    opacity: 0;
+    transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1),
+                transform 0.9s cubic-bezier(0.22,1,0.36,1);
+  }
+
+  @media print {
+    [data-anim], .wchip, .onode {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
+  [data-anim="up"]    { transform: translateY(36px); }
+  [data-anim="left"]  { transform: translateX(-36px); }
+  [data-anim="right"] { transform: translateX(36px); }
+  [data-anim="scale"] { transform: scale(0.82); }
+  [data-anim="pop"]   { transform: scale(0.6) translateY(20px); }
+
+  [data-anim].anim-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* word chips start scattered */
+  .wchip { opacity: 0; transform: scale(0.5) translateY(20px);
+           transition: opacity 0.6s cubic-bezier(0.34,1.56,0.64,1),
+                       transform 0.6s cubic-bezier(0.34,1.56,0.64,1); }
+  .wchip.anim-in { opacity: 1; transform: none; }
+
+  /* orbit nodes */
+  .onode { opacity: 0; transform: translate(-50%, -50%) scale(0.5);
+           transition: opacity 0.65s cubic-bezier(0.34,1.56,0.64,1),
+                       transform 0.65s cubic-bezier(0.34,1.56,0.64,1); }
+  .onode.anim-in { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+  /* count-up numbers */
+  .tcell-num { font-variant-numeric: tabular-nums; }
+
+</style>
+
+<script src="deck-stage.js"></script>
+</head>
+<body>
+
+<deck-stage width="1920" height="1080">
+  <!-- ══ S1: COVER ══ -->
+  <section id="s1" data-label="01 표지">
+    <div class="deco-blob blob1"></div>
+    <div class="deco-blob blob2"></div>
+    <div class="deco-blob blob3"></div>
+
+    <div class="content">
+      <div class="event-badge" data-anim="up" data-delay="0">
+        <span class="eb-dot" style="background:#29ABE2;"></span>
+        <span class="eb-text">2026 은평교육협력특화지구사업</span>
+      </div>
+      <div class="headline" data-anim="up" data-delay="120">
+        <span class="nowrap">AI를 쓰는 사람에서,</span><br>
+        <span class="hl nowrap">AI를 만드는 사람으로.</span>
+      </div>
+      <div class="sub" data-anim="up" data-delay="240">인공지능융합전공 정찬희 멘토</div>
+      <!-- <div class="presenter" data-anim="up" data-delay="340">인공지능융합전공 재학생 발표</div> -->
+    </div>
+
+    <div class="deco-right" data-anim="scale" data-delay="200">
+      <div class="deco-ai">AI</div>
+    </div>
+  </section>
+
+  <!-- ══ S2: REAL OR FAKE ══ -->
+  <section id="s4" data-label="02 REAL OR FAKE">
+    <div class="slide-header">
+      <!-- <div class="s-tag" style="color:#29ABE2;font-size:var(--t-small);font-weight:700;margin-bottom:14px;">다른 전공이랑 뭐가 달라요?</div> -->
+      <div class="s-title">REAL OR FAKE</div>
+    </div>
+
+    <div class="cmp-grid">
+      <div class="cmp-card video-card" data-anim="up" data-answer="fake">
+        <video controls autoplay loop muted playsinline class="c-video">
+          <source src="./1.mp4" type="video/mp4">
+        </video>
+        <div class="answer-overlay"></div>
+      </div>
+       <div class="cmp-card video-card" data-anim="up" data-answer="real">
+        <video controls autoplay loop muted playsinline class="c-video">
+          <source src="./2.mp4" type="video/mp4">
+        </video>
+        <div class="answer-overlay"></div>
+      </div>
+       <div class="cmp-card video-card" data-anim="up" data-answer="real">
+        <video controls autoplay loop muted playsinline class="c-video">
+          <source src="./real.mp4" type="video/mp4">
+        </video>
+        <div class="answer-overlay"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S2: ICE BREAKING ══ -->
+  <section id="s2" data-label="02 아이스브레이킹">
+    <div class="big-q">?</div>
+
+    <div class="wchip wc-fill"    style="left:6%;top:16%;">ChatGPT</div>
+    <div class="wchip wc-yellow"  style="left:4%;top:37%;">자율주행</div>
+    <div class="wchip wc-soft"    style="left:6%;top:58%;">로봇</div>
+    <div class="wchip wc-fill"    style="left:10%;top:76%;">Gemini</div>
+    <div class="wchip wc-teal"    style="left:3%;top:88%;">챗봇</div>
+
+    <div class="wchip wc-yellow"  style="right:7%;top:14%;">추천 알고리즘</div>
+    <div class="wchip wc-fill"    style="right:4%;top:34%;">이미지 생성 AI</div>
+    <div class="wchip wc-soft"    style="right:7%;top:55%;">알파고</div>
+    <div class="wchip wc-teal"    style="right:5%;top:72%;">사기 탐지</div>
+    <div class="wchip wc-outline" style="right:8%;top:86%;">음성 인식</div>
+
+    <div class="wchip wc-soft"    style="left:31%;top:9%;">AI 번역</div>
+    <div class="wchip wc-outline" style="right:27%;top:8%;">자동완성</div>
+    <div class="wchip wc-teal"    style="left:29%;bottom:9%;">AI 작곡</div>
+    <div class="wchip wc-yellow"  style="right:29%;bottom:8%;">의료 AI</div>
+
+    <div class="center-text">
+      <div class="center-q">"AI하면 뭐가 떠올라요?"</div>
+      <div class="center-sub">자유롭게 외쳐봐요 — 틀린 답은 없어요!</div>
+    </div>
+  </section>
+
+  <!-- ══ S15: AI IN DAILY LIFE ══ -->
+  <section id="s15" data-label="02-1 일상 속 AI">
+    <div class="slide-header">
+      <div class="s-tag">사실, 우리 모두 매일 쓰고 있어요</div>
+      <div class="s-title">AI는 이미 우리 곁에 있어요</div>
+    </div>
+
+    <div class="daily-grid">
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">📱</div>
+        <div class="daily-name">유튜브·SNS<br>추천</div>
+        <div class="daily-desc">내가 좋아할 영상을<br>먼저 보여주는 AI</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">🗣️</div>
+        <div class="daily-name">스마트<br>스피커</div>
+        <div class="daily-desc">"시리야", "헤이 카카오"<br>음성 인식 AI</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">📸</div>
+        <div class="daily-name">스마트폰<br>카메라</div>
+        <div class="daily-desc">얼굴 인식, 자동 보정,<br>야간 모드 모두 AI</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">🌐</div>
+        <div class="daily-name">번역·자동완성</div>
+        <div class="daily-desc">파파고, 구글 번역,<br>키보드 추천어</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">🛒</div>
+        <div class="daily-name">쇼핑·배송<br>예측</div>
+        <div class="daily-desc">"이런 상품 어때요?"<br>맞춤 추천</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">🎵</div>
+        <div class="daily-name">음악 스트리밍<br>플레이리스트</div>
+        <div class="daily-desc">멜론·스포티파이의<br>취향 분석 AI</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">🚗</div>
+        <div class="daily-name">내비게이션<br>경로 안내</div>
+        <div class="daily-desc">실시간 교통 데이터<br>학습으로 최적 경로</div>
+      </div>
+      <div class="daily-card" data-anim="up">
+        <div class="daily-icon">💬</div>
+        <div class="daily-name">챗봇·고객<br>상담</div>
+        <div class="daily-desc">은행·쇼핑몰 24시간<br>응대해주는 AI</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ S3: DEFINITION ══ -->
+  <section id="s3" data-label="03 전공 정의">
+    <div class="deco-circle-bg"></div>
+    <div class="deco-circle-sm"></div>
+
+    <div class="inner">
+      <div class="tag" data-anim="left" data-delay="0">인공지능융합전공이란?</div>
+      <div class="def-main" data-anim="up" data-delay="150">
+        "인간과 사회에 대한 이해를 바탕으로,<br>
+        AI 기술로 진짜 문제를 풀어내는 전공."
+      </div>
+      <div class="def-sub-list">
+        <div class="def-sub" data-anim="up">
+          <div class="def-sub-dot"></div>
+          <div>모델을 만드는 법만 배우는 게 아니라,<br><strong>어디에·누구를 위해 쓸지</strong>까지 고민해요.</div>
+        </div>
+        <div class="def-sub" data-anim="up">
+          <div class="def-sub-dot"></div>
+          <div>기술과 인문·예술·경영을 연결하도록<br>처음부터 설계된 전공이에요.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S4: COMPARISON ══ -->
+  <section id="s4b" data-label="04 전공 비교">
+    <div class="slide-header">
+      <div class="s-tag" style="color:#29ABE2;font-size:var(--t-small);font-weight:700;margin-bottom:14px;">다른 전공이랑 뭐가 달라요?</div>
+      <div class="s-title">비슷해 보이지만, 다르게 설계됐어요</div>
+    </div>
+
+    <div class="cmp-grid">
+      <div class="cmp-card" data-anim="up">
+        <div class="c-tag">Option A</div>
+        <div class="c-name">컴퓨터공학과,<br>소프트웨어학과</div>
+        <div class="c-focus">SW 시스템 + 깊은 코딩</div>
+      </div>
+      <div class="cmp-card" data-anim="up">
+        <div class="c-tag">Option B</div>
+        <div class="c-name">인공지능학과<br><p style="color:white">.</p></div>
+        <div class="c-focus">AI 모델 이론 + 성능</div>
+      </div>
+      <div class="cmp-card hero" data-anim="up">
+        <div class="c-tag">우리 전공</div>
+        <div class="c-name">인공지능<br>융합전공</div>
+        <div class="c-focus">AI 기술 + 도메인 적용</div>
+        <div class="cmp-badge">코딩만 하는 곳 X</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S5: AI + X ══ -->
+  <section id="s5" data-label="05 AI+X 융합">
+    <div class="left">
+      <div class="l-tag" data-anim="left" data-delay="0">AI + X</div>
+      <div class="l-title" data-anim="up" data-delay="100">모든 분야의<br>다리 놓는 사람</div>
+      <div class="l-desc" data-anim="up" data-delay="220">AI와 각 분야를 연결하는 것,<br>그게 우리 전공이 키우는 능력이에요.</div>
+      <div class="l-cta" data-anim="up" data-delay="340">"이공계만의 전공이 아니에요"</div>
+    </div>
+
+    <div class="orbit-wrap">
+      <div class="o-ring o-ring-1"></div>
+      <div class="o-ring o-ring-2"></div>
+      <div class="o-center">AI</div>
+
+      <div class="onode" style="left:50%;top:7%;">
+        <div class="onode-dot" style="background:#E8634A;">🎬</div>
+        <div class="onode-label">영상·미디어</div>
+        <div class="onode-sub">자동 편집·생성</div>
+      </div>
+      <div class="onode" style="left:87%;top:25%;">
+        <div class="onode-dot" style="background:#3BAF7A;">🏥</div>
+        <div class="onode-label">의학·헬스케어</div>
+        <div class="onode-sub">AI 진단·치료</div>
+      </div>
+      <div class="onode" style="left:94%;top:60%;">
+        <div class="onode-dot" style="background:#9B72CF;">🎨</div>
+        <div class="onode-label">미술·디자인</div>
+        <div class="onode-sub">생성형 AI 아트</div>
+      </div>
+      <div class="onode" style="left:72%;top:93%;">
+        <div class="onode-dot" style="background:#F0A500;">🎵</div>
+        <div class="onode-label">음악·콘텐츠</div>
+        <div class="onode-sub">AI 작곡</div>
+      </div>
+      <div class="onode" style="left:28%;top:93%;">
+        <div class="onode-dot" style="background:#29ABE2;">📚</div>
+        <div class="onode-label">인문·사회학</div>
+        <div class="onode-sub">AI 윤리·편향</div>
+      </div>
+      <div class="onode" style="left:6%;top:60%;">
+        <div class="onode-dot" style="background:#FF6B6B;">💼</div>
+        <div class="onode-label">경영·창업</div>
+        <div class="onode-sub">AI 스타트업</div>
+      </div>
+      <div class="onode" style="left:13%;top:25%;">
+        <div class="onode-dot" style="background:#06C49A;">🎓</div>
+        <div class="onode-label">교육</div>
+        <div class="onode-sub">맞춤형 AI 튜터</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S16: STUDENT PROJECT EXAMPLES ══ -->
+  <section id="s16" data-label="05-1 학생 프로젝트">
+    <div class="slide-header">
+      <div class="s-tag">실제로 학생들은 이런 걸 만들어요</div>
+      <div class="s-title">우리 전공 학생 프로젝트 사례</div>
+    </div>
+
+    <div class="proj-grid">
+      <div class="proj-card" data-anim="up">
+        <div class="proj-tag">PROJECT 01</div>
+        <div class="proj-name">고양이 표정<br>분석 앱</div>
+        <div class="proj-desc">반려묘의 표정과 자세를 인식해 기분을 알려주는 모바일 앱. 컴퓨터 비전과 모바일 UX를 결합한 융합 프로젝트.</div>
+        <div class="proj-tags">
+          <div class="proj-mini">컴퓨터비전</div>
+          <div class="proj-mini">UX 디자인</div>
+        </div>
+      </div>
+      <div class="proj-card" data-anim="up">
+        <div class="proj-tag">PROJECT 02</div>
+        <div class="proj-name">AI 시 작가<br>플랫폼</div>
+        <div class="proj-desc">사용자의 감정 키워드를 입력하면 그에 맞는 시를 생성해주는 웹 플랫폼. 생성형 AI와 문학을 연결한 시도.</div>
+        <div class="proj-tags">
+          <div class="proj-mini">생성형 AI</div>
+          <div class="proj-mini">스토리텔링</div>
+        </div>
+      </div>
+      <div class="proj-card" data-anim="up">
+        <div class="proj-tag">PROJECT 03</div>
+        <div class="proj-name">청각장애인<br>수어 번역기</div>
+        <div class="proj-desc">실시간 수어 동작을 인식해 한국어로 번역하는 시스템. 사회적 가치와 AI 기술의 융합 사례.</div>
+        <div class="proj-tags">
+          <div class="proj-mini">딥러닝</div>
+          <div class="proj-mini">사회 문제</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ S6: TECH TRACK ══ -->
+  <section id="s6" data-label="06 TECH 트랙">
+    <div class="slide-header">
+      <div>
+        <div class="track-pill tp-tech">TECH Track</div>
+        <div class="track-title-big">AI를 직접 설계하고 만드는 길</div>
+      </div>
+      <div class="track-sub" style="padding-bottom:14px;">이론 + 실습 병행 코어 과목들</div>
+    </div>
+
+    <div class="t-grid">
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">01</div>
+        <div class="tcell-name">프로그래밍<br>기초와 실습</div>
+      </div>
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">02</div>
+        <div class="tcell-name">자료구조 &<br>알고리즘</div>
+      </div>
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">03</div>
+        <div class="tcell-name">데이터 분석과<br>AI 기초</div>
+      </div>
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">04</div>
+        <div class="tcell-name">기계학습 &<br>딥러닝</div>
+      </div>
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">05</div>
+        <div class="tcell-name">자연어처리 &<br>컴퓨터비전</div>
+      </div>
+      <div class="tcell" data-anim="up">
+        <div class="tcell-num">06</div>
+        <div class="tcell-name">생성형 AI &<br>멀티모달 AI</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S7: HUMAN TRACK ══ -->
+  <section id="s7" data-label="07 HUMAN 트랙">
+    <div class="slide-header">
+      <div class="track-pill tp-human">HUMAN Track</div>
+      <div class="track-title-big">AI를 사람·사회에 닿게 하는 길</div>
+    </div>
+
+    <div class="t-grid" style="bottom:240px;">
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">01</div>
+        <div class="tcell-name">사용자 경험<br>(UX) 디자인</div>
+      </div>
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">02</div>
+        <div class="tcell-name">문화콘텐츠와<br>자연어처리</div>
+      </div>
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">03</div>
+        <div class="tcell-name">AI와<br>스토리텔링</div>
+      </div>
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">04</div>
+        <div class="tcell-name">AI 윤리</div>
+      </div>
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">05</div>
+        <div class="tcell-name">케이팝마케팅</div>
+      </div>
+      <div class="tcell" style="background:white;" data-anim="up">
+        <div class="tcell-num" style="color:var(--orange);">06</div>
+        <div class="tcell-name">인간-AI 상호작용</div>
+      </div>
+    </div>
+
+    <div class="mix-bar">
+      <div class="mb-text">TECH와 HUMAN, 자유롭게 섞어서 들을 수 있어요.</div>
+      <div class="mb-chips">
+        <div class="mb-chip t">TECH</div>
+        <div class="mb-plus">+</div>
+        <div class="mb-chip h">HUMAN</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S8: 중고등학교 준비 ══ -->
+  <section id="s8" data-label="08 지금 준비할 것">
+    <div class="slide-header">
+      <div class="s-tag" style="color:#29ABE2;font-size:var(--t-small);font-weight:700;margin-bottom:14px;">입학 전에 무엇을 하면 좋을까요?</div>
+      <div class="s-title" style="font-size:var(--t-title);font-weight:900;color:var(--warm-dark);line-height:1.1;">지금 당장 시작할 수 있어요</div>
+    </div>
+
+    <div class="prep-grid">
+      <div class="prep-card" data-anim="up">
+        <div class="prep-icon">💻</div>
+        <div class="prep-title">AI 직접 써보기</div>
+        <div class="prep-desc">ChatGPT, Gemini 등 직접 써보기</div>
+      </div>
+      <div class="prep-card" data-anim="up">
+        <div class="prep-icon">🌱</div>
+        <div class="prep-title">관심 분야 x AI</div>
+        <div class="prep-desc">좋아하는 분야 + AI 조합을 상상해보기</div>
+      </div>
+      <div class="prep-card" data-anim="up">
+        <div class="prep-icon">📐</div>
+        <div class="prep-title">수학과 친해지기</div>
+        <div class="prep-desc">겁내지 않는 수준이면 OK</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S9: ACTIVITIES ══ -->
+  <section id="s9" data-label="09 비교과 활동">
+    <div class="slide-header">
+      <div class="s-tag" style="color:#29ABE2;font-size:var(--t-small);font-weight:700;margin-bottom:14px;">수업 밖에서도 이런 걸 해요</div>
+      <div class="s-title" style="font-size:var(--t-title);font-weight:900;color:var(--warm-dark);line-height:1.1;">학교 밖으로 나가는 경험들</div>
+    </div>
+
+    <div class="act-grid">
+      <div class="act-col" data-anim="up">
+        <div class="act-col-hdr">
+          <div class="act-col-tag" style="color:#29ABE2;">GLOBAL</div>
+          <div class="act-col-name">글로벌</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:#29ABE2;"></div>
+          <div class="act-text">해외 SW 챌린지</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:#29ABE2;"></div>
+          <div class="act-text">국제 학회 참가</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:#29ABE2;"></div>
+          <div class="act-text">해외 대학 공동 워크숍</div>
+        </div>
+        <div class="act-ph">[ 해외로! ]</div>
+      </div>
+      <div class="act-col" data-anim="up">
+        <div class="act-col-hdr">
+          <div class="act-col-tag" style="color:var(--teal);">RESEARCH</div>
+          <div class="act-col-name">리서치</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--teal);"></div>
+          <div class="act-text">융합 학술제</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--teal);"></div>
+          <div class="act-text">국제 컨퍼런스 학생 부문</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--teal);"></div>
+          <div class="act-text">AI 사회 문제 해결<br>프로젝트</div>
+        </div>
+        <div class="act-ph">[ 학회로! ]</div>
+      </div>
+      <div class="act-col" data-anim="up">
+        <div class="act-col-hdr">
+          <div class="act-col-tag" style="color:var(--orange);">EXPERIENCE</div>
+          <div class="act-col-name">경험</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--orange);"></div>
+          <div class="act-text">AI 해커톤</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--orange);"></div>
+          <div class="act-text">기업 탐방<br>(방송·게임·보안)</div>
+        </div>
+        <div class="act-item">
+          <div class="act-dot" style="background:var(--orange);"></div>
+          <div class="act-text">청소년 AI 멘토링</div>
+        </div>
+        <div class="act-ph">[ 사회로! ]</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S17: A SEMESTER LOOK ══ -->
+  <section id="s17" data-label="09-1 학년별 흐름">
+    <div class="slide-header">
+      <div class="s-tag">대학에 와서 어떻게 성장해 나갈까요?</div>
+      <div class="s-title">4년의 학년별 성장 로드맵</div>
+    </div>
+
+    <div class="sem-flow">
+      <div class="sem-step" data-anim="up">
+        <div class="sem-num">1학년</div>
+        <div class="sem-name">기초 다지기</div>
+        <div class="sem-list">
+          <div class="sem-item">파이썬 프로그래밍</div>
+          <div class="sem-item">기초 수학·통계</div>
+          <div class="sem-item">AI 입문</div>
+          <div class="sem-item">팀 프로젝트 첫 경험</div>
+        </div>
+      </div>
+      <div class="sem-step" data-anim="up">
+        <div class="sem-num">2학년</div>
+        <div class="sem-name">트랙 탐색</div>
+        <div class="sem-list">
+          <div class="sem-item">머신러닝 핵심</div>
+          <div class="sem-item">데이터 분석 실습</div>
+          <div class="sem-item">TECH·HUMAN 선택</div>
+          <div class="sem-item">교내 해커톤 도전</div>
+        </div>
+      </div>
+      <div class="sem-step" data-anim="up">
+        <div class="sem-num">3학년</div>
+        <div class="sem-name">심화·응용</div>
+        <div class="sem-list">
+          <div class="sem-item">딥러닝 / NLP / CV</div>
+          <div class="sem-item">기업 인턴십</div>
+          <div class="sem-item">실전 프로젝트</div>
+          <div class="sem-item">국제 대회 참가</div>
+        </div>
+      </div>
+      <div class="sem-step" data-anim="up">
+        <div class="sem-num">4학년</div>
+        <div class="sem-name">진로 결정</div>
+        <div class="sem-list">
+          <div class="sem-item">캡스톤 디자인</div>
+          <div class="sem-item">취업 / 창업 / 대학원</div>
+          <div class="sem-item">졸업 작품 발표</div>
+          <div class="sem-item">포트폴리오 완성</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ S10: CAREER ══ -->
+  <section id="s10" data-label="10 진로">
+    <div class="slide-header">
+      <div class="s-tag">졸업 후 어떤 길이 있나요?</div>
+      <div class="s-title">두 방향, 무한한 조합</div>
+    </div>
+
+    <div class="career-cols">
+      <div class="career-col cc-tech" data-anim="left">
+        <div class="cc-head">TECH 진로</div>
+        <div class="career-tags">
+          <div class="ctag">AI 엔지니어</div>
+          <div class="ctag">머신러닝 연구자</div>
+          <div class="ctag">데이터 사이언티스트</div>
+          <div class="ctag">생성형 AI 개발자</div>
+          <div class="ctag">AI 시스템 설계자</div>
+          <div class="ctag">딥러닝 연구자</div>
+        </div>
+      </div>
+      <div class="career-col cc-human" data-anim="right">
+        <div class="cc-head">HUMAN 진로</div>
+        <div class="career-tags">
+          <div class="ctag">AI 서비스 기획자 (PM)</div>
+          <div class="ctag">UX 디자이너</div>
+          <div class="ctag">AI 콘텐츠 프로듀서</div>
+          <div class="ctag">헬스케어 기획자</div>
+          <div class="ctag">AI 스타트업 창업</div>
+          <div class="ctag">AI 윤리·정책 전문가</div>
+          <div class="ctag">메타버스 콘텐츠 기획</div>
+        </div>
+      </div>
+    </div>
+    <div class="career-footer">대학원·연구자 트랙도 있어요</div>
+  </section>
+
+  <!-- ══ S11: PERSONA ══ -->
+  <section id="s11" data-label="11 이런 친구에게">
+    <div class="slide-header">
+      <div class="s-tag">이 전공이 잘 맞는 유형</div>
+      <div class="s-title">이런 친구에게 잘 맞아요</div>
+    </div>
+
+    <div class="persona-grid">
+      <div class="pcard" data-anim="up">
+        <div class="pcard-icon">🔍</div>
+        <div class="pcard-title">"왜 이렇게<br>작동하지?"</div>
+        <div class="pcard-desc">호기심이 강하고<br>원리를 파고드는 게<br>재밌는 사람.</div>
+      </div>
+      <div class="pcard" data-anim="up">
+        <div class="pcard-icon">📐</div>
+        <div class="pcard-title">수학·과학이<br>무섭지 않은</div>
+        <div class="pcard-desc">잘할 필요 없어요.<br>"해볼게요" 마음만<br>있으면 충분해요.</div>
+      </div>
+      <div class="pcard" data-anim="up">
+        <div class="pcard-icon">🌍</div>
+        <div class="pcard-title">기술로<br>문제를 푸는</div>
+        <div class="pcard-desc">관심 분야에 AI를 얹어보고 싶은 사람.</div>
+      </div>
+      <div class="pcard" data-anim="up">
+        <div class="pcard-icon">🔀</div>
+        <div class="pcard-title">이과·문과<br>통합형 인재</div>
+        <div class="pcard-desc">어느 쪽도 딱 아닌 것 같은 융합형.</div>
+      </div>
+    </div>
+
+    <div class="courage-bar">
+      <div class="cb-icon">💪</div>
+      <div class="cb-text">코딩 한 번도 안 해봤어도 괜찮아요. 의지만 있으면 충분해요!</div>
+    </div>
+  </section>
+
+  <!-- ══ S12: QUIZ ══ -->
+  <section id="s12" data-label="12 퀴즈">
+    <div class="slide-header">
+      <div class="s-tag">오늘 강연 복습</div>
+      <div class="s-title">손 들어서 맞혀봐요!</div>
+    </div>
+
+    <div class="quiz-list">
+      <div class="qitem" data-anim="up" onclick="this.classList.toggle('on')">
+        <div class="q-num">Q1</div>
+        <div class="q-body">
+          <div class="q-text">이 전공은 코딩만 잘하면 되는 전공이다. (O / X)</div>
+          <div class="q-ans">X — 코딩은 도구 중 하나, 융합 능력과 도메인 적용이 핵심이에요.</div>
+        </div>
+        <div class="q-badge">X</div>
+      </div>
+      <div class="qitem" data-anim="up" onclick="this.classList.toggle('on')">
+        <div class="q-num">Q2</div>
+        <div class="q-body">
+          <div class="q-text">이 전공과 협업하는 분야가 아닌 것은?<br>① 영상   ② 의학   ③ 미술   ④ 정답 없음</div>
+          <div class="q-ans">④ 정답 없음 — 영상, 의학, 미술 모두 협업 가능! AI는 모든 분야와 연결돼요.</div>
+        </div>
+        <div class="q-badge">4</div>
+      </div>
+      <div class="qitem" data-anim="up" onclick="this.classList.toggle('on')">
+        <div class="q-num">Q3</div>
+        <div class="q-body">
+          <div class="q-text">AI 모델을 직접 만드는 길 vs AI를 사람·사회에 적용하는 길?</div>
+        </div>
+        <div class="q-badge">All</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ S14: COMPARISON ══ -->
+  <section id="s14" data-label="네이버 카페">
+    <div class="slide-header">
+      <div class="s-tag" style="color:#29ABE2;font-size:var(--t-small);font-weight:700;margin-bottom:14px;">궁금한 점이 있다면?</div>
+      <div class="s-title">은평대전 네이버 카페</div>
+    </div>
+
+    <div class="cmp-grid" style="display:flex;justify-content:center;align-items:center;grid-template-columns:none;">
+      <img src="./cafe.png" width="800px">
+    </div>
+  </section>
+
+  <!-- ══ S13: CLOSING ══ -->
+  <section id="s13" data-label="13 마무리 Q&A">
+    <div class="deco-top"></div>
+    <div class="deco-bot"></div>
+
+    <div class="close-wrap">
+      <div class="close-quote" data-anim="up" data-delay="0">
+        "AI는 모든 분야의 <span class="hl">언어</span>가 되고 있어요.<br>
+        그 언어를 가장 <span class="hl">넓게 쓰는</span> 전공."
+      </div>
+      <div class="qa-box" data-anim="scale" data-delay="300">
+        <div class="qa-label">Q&A</div>
+        <div class="qa-sub">무엇이든 물어보세요!</div>
+      </div>
+      <div class="close-footer">오늘 함께해줘서 고마워요 · 은평대전 2026</div>
+    </div>
+  </section>
+
+</deck-stage>
+
+<script>
+  // Speaker notes sync — just post once on load; deck-stage handles the rest
+  setTimeout(() => {
+    window.postMessage({ slideIndexChanged: 0 }, '*');
+  }, 400);
+</script>
+
+
+<script>
+(function() {
+  // ── Animation controller ──────────────────────────────
+  let currentSlide = -1;
+
+  function animateSlide(idx) {
+    if (idx === currentSlide) return;
+    currentSlide = idx;
+
+    const stage = document.querySelector('deck-stage');
+    const sections = stage ? stage.querySelectorAll('section') : [];
+    const slide = sections[idx];
+    if (!slide) return;
+
+    // Reset all anim-in in this slide first (in case revisiting)
+    slide.querySelectorAll('[data-anim], .wchip, .onode').forEach(el => {
+      el.classList.remove('anim-in');
+    });
+
+    // Get all animated elements in DOM order
+    const els = [...slide.querySelectorAll('[data-anim], .wchip, .onode')];
+
+    els.forEach((el, i) => {
+      const base = parseInt(el.dataset.delay || 0, 10);
+      // If no explicit delay, stagger by DOM order
+      const stagger = el.dataset.delay !== undefined ? base : i * 80;
+      const delay = Math.min(base + stagger * (el.dataset.delay !== undefined ? 0 : 1), 900);
+      const finalDelay = el.dataset.delay !== undefined ? base : i * 140;
+
+      setTimeout(() => {
+        el.classList.add('anim-in');
+      }, finalDelay + 120);
+    });
+
+    // Count-up removed per user request
+  }
+
+  // Listen for slide changes — only from deck-stage (not self-posted)
+  let _animBusy = false;
+  window.addEventListener('message', e => {
+    if (e.data && typeof e.data.slideIndexChanged === 'number' && !_animBusy) {
+      _animBusy = true;
+      animateSlide(e.data.slideIndexChanged);
+      setTimeout(() => { _animBusy = false; }, 100);
+    }
+  });
+
+  // Initial
+  setTimeout(() => animateSlide(0), 500);
+})();
+</script>
+
+<script>
+document.querySelectorAll('deck-stage > section').forEach(s => {
+  const img = document.createElement('img');
+  img.src = 'logo.png';
+  img.alt = 'logo';
+  img.style.cssText = 'position:absolute;top:20px;right:28px;height:130px;width:auto;z-index:9999;pointer-events:none;';
+  s.appendChild(img);
+});
+</script>
+
+<script>
+// Handle video card answer overlay with toggle
+document.addEventListener('DOMContentLoaded', function() {
+  const videoCards = document.querySelectorAll('#s4 .cmp-card.video-card');
+  videoCards.forEach((card) => {
+    const answer = card.getAttribute('data-answer');
+    const overlay = card.querySelector('.answer-overlay');
+    
+    card.addEventListener('click', function() {
+      overlay.classList.toggle('show');
+      if (overlay.classList.contains('show')) {
+        overlay.textContent = answer.toUpperCase();
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
