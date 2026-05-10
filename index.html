@@ -30,11 +30,11 @@
 
   "그럼 지금부터가 중요해요. 대학 와서 잘하려면 지금부터 뭘 하면 좋을까요? 거창한 게 아니에요. AI 도구를 직접 써보고, 관심 분야를 탐구하고, 작은 프로젝트 경험을 쌓으면 돼요. 코딩을 완벽히 배워야 하는 게 아니라, 뭔가를 만들어봤다는 경험 자체가 큰 자산이에요. 지금 당장 오늘부터 할 수 있는 것들이에요.",
 
-  "수업 외에 하는 활동도 꽤 다양해요. 해외 SW 챌린지, 국제 학회 참가, 일본 대학과 공동 워크숍 같은 글로벌 경험도 있고요. AI 편향 분석 대회처럼 사회 문제를 AI로 풀어보는 연구 대회도 있어요. 게임사·방송사 탐방, 지역사회 청소년 AI 멘토링 같은 경험도 할 수 있어요. 수업에서 배운 걸 실제로 써보는 기회가 많아요.",
+  "수업 외에 하는 활동도 꽤 다양해요. 해외 AI·코딩 도전, 세계 학생들과의 발표, 일본 대학과 함께하는 팀 활동 같은 해외 경험도 있고요. AI가 한쪽으로 치우친 판단을 하지 않게 고민하는 프로젝트처럼 사회 문제를 AI로 풀어보는 활동도 있어요. 게임사·방송사 탐방, 지역사회 청소년 AI 멘토링 같은 경험도 할 수 있어요. 수업에서 배운 걸 실제로 써보는 기회가 많아요.",
 
   "그럼 4년 동안 어떻게 성장해 나가는지 한눈에 보여드릴게요. 1학년 때는 기초를 다져요. 파이썬 프로그래밍, 기초 수학, 그리고 처음으로 팀 프로젝트를 경험하게 돼요. 2학년에는 머신러닝 핵심을 배우면서 본인이 어느 트랙으로 갈지 탐색하게 돼요. 3학년이 가장 알찬 시기인데, 딥러닝, NLP, 컴퓨터 비전 같은 전문 과목들을 배우면서 인턴십이나 국제 대회에도 나가요. 4학년에는 캡스톤 디자인으로 큰 졸업 작품을 만들고, 취업·창업·대학원 중에서 진로를 결정해요. 1학년 때 코딩 처음 해본 친구가 4학년이 되면 충분히 멋진 작품을 만들어내요. 정말이에요.",
 
-  "졸업 후 진로는 크게 두 방향이에요. 테크 쪽으로 가면 AI 엔지니어, 머신러닝 연구자, 데이터 사이언티스트 같은 길이 열려요. 휴먼 쪽으로 가면 AI 서비스 기획자, UX 디자이너, 콘텐츠 프로듀서, 스타트업 창업 같은 길도 있어요. 아직 뭘 하고 싶은지 모르겠다는 분들한테 오히려 좋은 전공이에요. 입학 후 탐구하면서 찾아가도 되거든요.",
+  "졸업 후 진로는 크게 두 방향이에요. 테크 쪽으로 가면 AI 엔지니어, AI 연구자, 데이터 분석가 같은 길이 열려요. 휴먼 쪽으로 가면 AI 서비스 기획자, UX 디자이너, AI 콘텐츠 제작자, 스타트업 창업 같은 길도 있어요. 아직 뭘 하고 싶은지 모르겠다는 분들한테 오히려 좋은 전공이에요. 입학 후 탐구하면서 찾아가도 되거든요.",
 
   "그럼 이 전공이 어떤 친구한테 잘 맞냐고 물어보시면요. 코딩을 한 번도 안 해봐도 괜찮아요, 정말요. 왜 이렇게 작동하지? 라는 호기심이 있고, 수학·과학을 무서워하지 않으면 충분해요. 기술로 사회나 예술 문제를 풀어보고 싶다거나, 이과·문과 한쪽에 갇히기 싫다면 딱이에요. 잘하는 것보다 하려는 의지가 더 중요해요.",
 
@@ -70,7 +70,7 @@
     --t-title:   93px;  /* ~70pt  */
     --t-sub:     67px;  /* ~50pt  */
     --t-body:    53px;  /* ~40pt  */
-    --t-small:   40px;  /* ~30pt  */
+    --t-small:   44px;  /* ~33pt  */
 
     /* ── 간격 ── */
     --px: 110px;
@@ -81,7 +81,12 @@
     --font-en: 'DM Sans', sans-serif;
   }
 
-  body { background: #222; font-family: var(--font-kr); }
+  body {
+    background: #222;
+    font-family: var(--font-kr);
+    word-break: keep-all;
+    overflow-wrap: normal;
+  }
 
   section {
     width: 1920px;
@@ -728,17 +733,17 @@
   }
 
   .onode-dot {
-    width: 76px; height: 76px;
+    width: 84px; height: 84px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 34px;
+    font-size: 38px;
     box-shadow: 0 4px 20px rgba(0,0,0,0.3);
   }
 
   .onode-label {
-    font-size: 28px;
+    font-size: 34px;
     font-weight: 700;
     color: white;
     white-space: nowrap;
@@ -746,8 +751,8 @@
   }
 
   .onode-sub {
-    font-size: 24px;
-    color: rgba(255,255,255,0.45);
+    font-size: 28px;
+    color: rgba(255,255,255,0.65);
     white-space: nowrap;
     text-align: center;
   }
@@ -910,18 +915,17 @@
     top: 350px; bottom: var(--pb);
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, 1fr);
+    grid-template-rows: 1fr;
     gap: 30px;
-    overflow: hidden;
   }
 
   .prep-card {
     background: white;
     border-radius: 24px;
-    padding: 28px 32px;
+    padding: 46px 44px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 22px;
     border: 2.5px solid var(--off-warm);
     position: relative;
     overflow: hidden;
@@ -943,7 +947,7 @@
   .prep-card:nth-child(6)::before { background: #1A85B5; }
 
   .prep-icon {
-    font-size: 44px;
+    font-size: 72px;
     line-height: 1;
   }
 
@@ -955,7 +959,7 @@
   }
 
   .prep-desc {
-    font-size: 28px;
+    font-size: 36px;
     color: var(--warm-sub);
     line-height: 1.5;
     flex: 1;
@@ -1047,7 +1051,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 28px;
+    font-size: 34px;
     color: var(--warm-sub);
     font-family: var(--font-en);
   }
@@ -1079,7 +1083,7 @@
 
   .career-col {
     border-radius: 24px;
-    padding: 48px 52px;
+    padding: 46px 50px;
     display: flex;
     flex-direction: column;
     gap: 24px;
@@ -1105,7 +1109,7 @@
   .ctag {
     padding: 14px 26px;
     border-radius: 50px;
-    font-size: var(--t-small);
+    font-size: 42px;
     font-weight: 700;
     line-height: 1;
   }
@@ -1142,7 +1146,7 @@
   .persona-grid {
     position: absolute;
     left: var(--px); right: var(--px);
-    top: 300px; bottom: 180px;
+    top: 295px; bottom: 165px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
@@ -1151,7 +1155,7 @@
   .pcard {
     background: white;
     border-radius: 24px;
-    padding: 44px 36px;
+    padding: 34px 30px;
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -1165,16 +1169,16 @@
   .pcard-icon { font-size: 60px; line-height: 1; }
 
   .pcard-title {
-    font-size: 60px;
+    font-size: 54px;
     font-weight: 900;
     color: var(--warm-dark);
     line-height: 1.3;
   }
 
   .pcard-desc {
-    font-size: 30px;
+    font-size: 34px;
     color: var(--warm-sub);
-    line-height: 1.65;
+    line-height: 1.45;
     flex: 1;
   }
 
@@ -1369,6 +1373,7 @@
     font-size: var(--t-body);
     color: var(--warm-sub);
     line-height: 1.6;
+    white-space: nowrap;
   }
 
   #s13 .close-footer {
@@ -1444,7 +1449,7 @@
   .daily-grid {
     position: absolute;
     left: var(--px); right: var(--px);
-    top: 320px; bottom: var(--pb);
+    top: 310px; bottom: var(--pb);
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: 1fr 1fr;
@@ -1454,7 +1459,7 @@
   .daily-card {
     background: white;
     border-radius: 24px;
-    padding: 28px 26px;
+    padding: 28px 28px;
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -1465,19 +1470,19 @@
   }
 
   .daily-icon {
-    font-size: 64px;
+    font-size: 70px;
     line-height: 1;
   }
 
   .daily-name {
-    font-size: 34px;
+    font-size: 42px;
     font-weight: 900;
     color: var(--warm-dark);
     line-height: 1.25;
   }
 
   .daily-desc {
-    font-size: 22px;
+    font-size: 32px;
     color: var(--warm-sub);
     line-height: 1.5;
   }
@@ -1530,7 +1535,7 @@
 
   .proj-tag {
     font-family: var(--font-en);
-    font-size: 26px;
+    font-size: 30px;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -1541,14 +1546,18 @@
   .proj-card:nth-child(3) .proj-tag { color: var(--teal); }
 
   .proj-name {
-    font-size: 46px;
+    font-size: 56px;
     font-weight: 900;
     color: white;
     line-height: 1.25;
   }
 
   .proj-desc {
-    display: none;
+    display: block;
+    font-size: 36px;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.45;
+    flex: 1;
   }
 
   .proj-tags {
@@ -1563,7 +1572,7 @@
     color: rgba(255,255,255,0.85);
     border-radius: 30px;
     padding: 8px 18px;
-    font-size: 22px;
+    font-size: 30px;
     font-weight: 700;
   }
 
@@ -1651,7 +1660,7 @@
   }
 
   .sem-item {
-    font-size: 32px;
+    font-size: 36px;
     color: var(--warm-text);
     line-height: 1.5;
     padding-left: 16px;
@@ -1776,10 +1785,10 @@
     <div class="wchip wc-fill"    style="left:10%;top:76%;">Gemini</div>
     <div class="wchip wc-teal"    style="left:3%;top:88%;">챗봇</div>
 
-    <div class="wchip wc-yellow"  style="right:7%;top:14%;">추천 알고리즘</div>
-    <div class="wchip wc-fill"    style="right:4%;top:34%;">이미지 생성 AI</div>
+    <div class="wchip wc-yellow"  style="right:7%;top:14%;">맞춤 추천</div>
+    <div class="wchip wc-fill"    style="right:4%;top:34%;">그림 만드는 AI</div>
     <div class="wchip wc-soft"    style="right:7%;top:55%;">알파고</div>
-    <div class="wchip wc-teal"    style="right:5%;top:72%;">사기 탐지</div>
+    <div class="wchip wc-teal"    style="right:5%;top:72%;">이상한 결제 찾기</div>
     <div class="wchip wc-outline" style="right:8%;top:86%;">음성 인식</div>
 
     <div class="wchip wc-soft"    style="left:31%;top:9%;">AI 번역</div>
@@ -1804,42 +1813,42 @@
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">📱</div>
         <div class="daily-name">유튜브·SNS<br>추천</div>
-        <div class="daily-desc">내가 좋아할 영상을<br>먼저 보여주는 AI</div>
+        <div class="daily-desc">좋아할 영상을<br>먼저 보여줘요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">🗣️</div>
         <div class="daily-name">스마트<br>스피커</div>
-        <div class="daily-desc">"시리야", "헤이 카카오"<br>음성 인식 AI</div>
+        <div class="daily-desc">내 말을 듣고<br>대답해요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">📸</div>
         <div class="daily-name">스마트폰<br>카메라</div>
-        <div class="daily-desc">얼굴 인식, 자동 보정,<br>야간 모드 모두 AI</div>
+        <div class="daily-desc">얼굴을 찾고<br>사진을 보정해요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">🌐</div>
         <div class="daily-name">번역·자동완성</div>
-        <div class="daily-desc">파파고, 구글 번역,<br>키보드 추천어</div>
+        <div class="daily-desc">말을 바꾸고<br>다음 단어를 맞혀요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">🛒</div>
         <div class="daily-name">쇼핑·배송<br>예측</div>
-        <div class="daily-desc">"이런 상품 어때요?"<br>맞춤 추천</div>
+        <div class="daily-desc">필요할 만한 상품을<br>추천해요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">🎵</div>
-        <div class="daily-name">음악 스트리밍<br>플레이리스트</div>
-        <div class="daily-desc">멜론·스포티파이의<br>취향 분석 AI</div>
+        <div class="daily-name">음악<br>플레이리스트</div>
+        <div class="daily-desc">내 취향에 맞는<br>노래를 골라줘요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">🚗</div>
-        <div class="daily-name">내비게이션<br>경로 안내</div>
-        <div class="daily-desc">실시간 교통 데이터<br>학습으로 최적 경로</div>
+        <div class="daily-name">내비게이션<br>길 안내</div>
+        <div class="daily-desc">막히는 길을 피해<br>안내해요</div>
       </div>
       <div class="daily-card" data-anim="up">
         <div class="daily-icon">💬</div>
         <div class="daily-name">챗봇·고객<br>상담</div>
-        <div class="daily-desc">은행·쇼핑몰 24시간<br>응대해주는 AI</div>
+        <div class="daily-desc">질문에 바로<br>답해줘요</div>
       </div>
     </div>
   </section>
@@ -1853,17 +1862,17 @@
     <div class="inner">
       <div class="tag" data-anim="left" data-delay="0">인공지능융합전공이란?</div>
       <div class="def-main" data-anim="up" data-delay="150">
-        "인간과 사회에 대한 이해를 바탕으로,<br>
-        AI 기술로 진짜 문제를 풀어내는 전공."
+        "사람과 사회를 이해하고,<br>
+        AI로 생활 속 문제를 해결하는 전공."
       </div>
       <div class="def-sub-list">
         <div class="def-sub" data-anim="up">
           <div class="def-sub-dot"></div>
-          <div>모델을 만드는 법만 배우는 게 아니라,<br><strong>어디에·누구를 위해 쓸지</strong>까지 고민해요.</div>
+          <div>AI를 만드는 법에서 끝나지 않고,<br><strong>누구에게 도움이 될지</strong>까지 함께 생각해요.</div>
         </div>
         <div class="def-sub" data-anim="up">
           <div class="def-sub-dot"></div>
-          <div>기술과 인문·예술·경영을 연결하도록<br>처음부터 설계된 전공이에요.</div>
+          <div>기술을 예술·의료·경영·교육 같은<br>관심 분야와 연결하는 전공이에요.</div>
         </div>
       </div>
     </div>
@@ -1880,18 +1889,18 @@
       <div class="cmp-card" data-anim="up">
         <div class="c-tag">Option A</div>
         <div class="c-name">컴퓨터공학과,<br>소프트웨어학과</div>
-        <div class="c-focus">SW 시스템 + 깊은 코딩</div>
+        <div class="c-focus">앱·프로그램을 깊게 만드는 법</div>
       </div>
       <div class="cmp-card" data-anim="up">
         <div class="c-tag">Option B</div>
         <div class="c-name">인공지능학과<br><p style="color:white">.</p></div>
-        <div class="c-focus">AI 모델 이론 + 성능</div>
+        <div class="c-focus">AI가 더 똑똑해지는 원리</div>
       </div>
       <div class="cmp-card hero" data-anim="up">
         <div class="c-tag">우리 전공</div>
         <div class="c-name">인공지능<br>융합전공</div>
-        <div class="c-focus">AI 기술 + 도메인 적용</div>
-        <div class="cmp-badge">코딩만 하는 곳 X</div>
+        <div class="c-focus">내 관심 분야에 AI 붙이기</div>
+        <div class="cmp-badge">코딩만 하는 전공 X</div>
       </div>
     </div>
   </section>
@@ -1900,8 +1909,8 @@
   <section id="s5" data-label="05 AI+X 융합">
     <div class="left">
       <div class="l-tag" data-anim="left" data-delay="0">AI + X</div>
-      <div class="l-title" data-anim="up" data-delay="100">모든 분야의<br>다리 놓는 사람</div>
-      <div class="l-desc" data-anim="up" data-delay="220">AI와 각 분야를 연결하는 것,<br>그게 우리 전공이 키우는 능력이에요.</div>
+      <div class="l-title" data-anim="up" data-delay="100">AI와 세상을<br>연결하는 사람</div>
+      <div class="l-desc" data-anim="up" data-delay="220">좋아하는 분야에 AI를 더해<br>새로운 해결책을 만드는 힘을 길러요.</div>
       <div class="l-cta" data-anim="up" data-delay="340">"이공계만의 전공이 아니에요"</div>
     </div>
 
@@ -1913,17 +1922,17 @@
       <div class="onode" style="left:50%;top:7%;">
         <div class="onode-dot" style="background:#E8634A;">🎬</div>
         <div class="onode-label">영상·미디어</div>
-        <div class="onode-sub">자동 편집·생성</div>
+        <div class="onode-sub">영상 만들기</div>
       </div>
       <div class="onode" style="left:87%;top:25%;">
         <div class="onode-dot" style="background:#3BAF7A;">🏥</div>
-        <div class="onode-label">의학·헬스케어</div>
-        <div class="onode-sub">AI 진단·치료</div>
+        <div class="onode-label">의료·건강</div>
+        <div class="onode-sub">질병 찾기 보조</div>
       </div>
       <div class="onode" style="left:94%;top:60%;">
         <div class="onode-dot" style="background:#9B72CF;">🎨</div>
         <div class="onode-label">미술·디자인</div>
-        <div class="onode-sub">생성형 AI 아트</div>
+        <div class="onode-sub">그림 만들기</div>
       </div>
       <div class="onode" style="left:72%;top:93%;">
         <div class="onode-dot" style="background:#F0A500;">🎵</div>
@@ -1933,17 +1942,17 @@
       <div class="onode" style="left:28%;top:93%;">
         <div class="onode-dot" style="background:#29ABE2;">📚</div>
         <div class="onode-label">인문·사회학</div>
-        <div class="onode-sub">AI 윤리·편향</div>
+        <div class="onode-sub">공정한 AI</div>
       </div>
       <div class="onode" style="left:6%;top:60%;">
         <div class="onode-dot" style="background:#FF6B6B;">💼</div>
         <div class="onode-label">경영·창업</div>
-        <div class="onode-sub">AI 스타트업</div>
+        <div class="onode-sub">AI 서비스 창업</div>
       </div>
       <div class="onode" style="left:13%;top:25%;">
         <div class="onode-dot" style="background:#06C49A;">🎓</div>
         <div class="onode-label">교육</div>
-        <div class="onode-sub">맞춤형 AI 튜터</div>
+        <div class="onode-sub">나만의 공부 도우미</div>
       </div>
     </div>
   </section>
@@ -1959,27 +1968,27 @@
       <div class="proj-card" data-anim="up">
         <div class="proj-tag">PROJECT 01</div>
         <div class="proj-name">고양이 표정<br>분석 앱</div>
-        <div class="proj-desc">반려묘의 표정과 자세를 인식해 기분을 알려주는 모바일 앱. 컴퓨터 비전과 모바일 UX를 결합한 융합 프로젝트.</div>
+        <div class="proj-desc">사진 속 고양이 표정과 자세를 보고 기분을 추측하는 앱.</div>
         <div class="proj-tags">
-          <div class="proj-mini">컴퓨터비전</div>
-          <div class="proj-mini">UX 디자인</div>
+          <div class="proj-mini">사진 인식 AI</div>
+          <div class="proj-mini">앱 사용성</div>
         </div>
       </div>
       <div class="proj-card" data-anim="up">
         <div class="proj-tag">PROJECT 02</div>
         <div class="proj-name">AI 시 작가<br>플랫폼</div>
-        <div class="proj-desc">사용자의 감정 키워드를 입력하면 그에 맞는 시를 생성해주는 웹 플랫폼. 생성형 AI와 문학을 연결한 시도.</div>
+        <div class="proj-desc">감정 단어를 넣으면 분위기에 맞는 시를 써주는 웹 서비스.</div>
         <div class="proj-tags">
-          <div class="proj-mini">생성형 AI</div>
-          <div class="proj-mini">스토리텔링</div>
+          <div class="proj-mini">글 쓰는 AI</div>
+          <div class="proj-mini">이야기 만들기</div>
         </div>
       </div>
       <div class="proj-card" data-anim="up">
         <div class="proj-tag">PROJECT 03</div>
         <div class="proj-name">청각장애인<br>수어 번역기</div>
-        <div class="proj-desc">실시간 수어 동작을 인식해 한국어로 번역하는 시스템. 사회적 가치와 AI 기술의 융합 사례.</div>
+        <div class="proj-desc">손동작을 알아보고 한국어 문장으로 바꿔주는 시스템.</div>
         <div class="proj-tags">
-          <div class="proj-mini">딥러닝</div>
+          <div class="proj-mini">배우는 AI</div>
           <div class="proj-mini">사회 문제</div>
         </div>
       </div>
@@ -1994,7 +2003,7 @@
         <div class="track-pill tp-tech">TECH Track</div>
         <div class="track-title-big">AI를 직접 설계하고 만드는 길</div>
       </div>
-      <div class="track-sub" style="padding-bottom:14px;">이론 + 실습 병행 코어 과목들</div>
+      <div class="track-sub" style="padding-bottom:14px;">원리를 배우고 바로 만들어봐요</div>
     </div>
 
     <div class="t-grid">
@@ -2060,7 +2069,7 @@
     </div>
 
     <div class="mix-bar">
-      <div class="mb-text">TECH와 HUMAN, 자유롭게 섞어서 들을 수 있어요.</div>
+      <div class="mb-text">기술 수업과 사람 중심 수업을 섞어 들을 수 있어요.</div>
       <div class="mb-chips">
         <div class="mb-chip t">TECH</div>
         <div class="mb-plus">+</div>
@@ -2090,7 +2099,7 @@
       <div class="prep-card" data-anim="up">
         <div class="prep-icon">📐</div>
         <div class="prep-title">수학과 친해지기</div>
-        <div class="prep-desc">겁내지 않는 수준이면 OK</div>
+        <div class="prep-desc">완벽하지 않아도 괜찮아요. 겁내지 않는 게 먼저!</div>
       </div>
     </div>
   </section>
@@ -2106,26 +2115,26 @@
       <div class="act-col" data-anim="up">
         <div class="act-col-hdr">
           <div class="act-col-tag" style="color:#29ABE2;">GLOBAL</div>
-          <div class="act-col-name">글로벌</div>
+          <div class="act-col-name">해외 경험</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:#29ABE2;"></div>
-          <div class="act-text">해외 SW 챌린지</div>
+          <div class="act-text">해외 AI·코딩 도전</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:#29ABE2;"></div>
-          <div class="act-text">국제 학회 참가</div>
+          <div class="act-text">세계 학생들과 발표</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:#29ABE2;"></div>
-          <div class="act-text">해외 대학 공동 워크숍</div>
+          <div class="act-text">해외 대학과 팀 활동</div>
         </div>
         <div class="act-ph">[ 해외로! ]</div>
       </div>
       <div class="act-col" data-anim="up">
         <div class="act-col-hdr">
-          <div class="act-col-tag" style="color:var(--teal);">RESEARCH</div>
-          <div class="act-col-name">리서치</div>
+          <div class="act-col-tag" style="color:var(--teal);">PROJECT</div>
+          <div class="act-col-name">탐구 활동</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--teal);"></div>
@@ -2133,26 +2142,26 @@
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--teal);"></div>
-          <div class="act-text">국제 컨퍼런스 학생 부문</div>
+          <div class="act-text">학생 발표 대회</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--teal);"></div>
-          <div class="act-text">AI 사회 문제 해결<br>프로젝트</div>
+          <div class="act-text">AI로 사회 문제<br>해결하기</div>
         </div>
         <div class="act-ph">[ 학회로! ]</div>
       </div>
       <div class="act-col" data-anim="up">
         <div class="act-col-hdr">
-          <div class="act-col-tag" style="color:var(--orange);">EXPERIENCE</div>
-          <div class="act-col-name">경험</div>
+          <div class="act-col-tag" style="color:var(--orange);">FIELD</div>
+          <div class="act-col-name">현장 경험</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--orange);"></div>
-          <div class="act-text">AI 해커톤</div>
+          <div class="act-text">AI 만들기 대회</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--orange);"></div>
-          <div class="act-text">기업 탐방<br>(방송·게임·보안)</div>
+          <div class="act-text">회사 탐방<br>(방송·게임·보안)</div>
         </div>
         <div class="act-item">
           <div class="act-dot" style="background:var(--orange);"></div>
@@ -2227,23 +2236,21 @@
         <div class="cc-head">TECH 진로</div>
         <div class="career-tags">
           <div class="ctag">AI 엔지니어</div>
-          <div class="ctag">머신러닝 연구자</div>
-          <div class="ctag">데이터 사이언티스트</div>
-          <div class="ctag">생성형 AI 개발자</div>
-          <div class="ctag">AI 시스템 설계자</div>
-          <div class="ctag">딥러닝 연구자</div>
+          <div class="ctag">AI 연구자</div>
+          <div class="ctag">데이터 분석가</div>
+          <div class="ctag">생성 AI 개발자</div>
+          <div class="ctag">AI 서비스 개발자</div>
         </div>
       </div>
       <div class="career-col cc-human" data-anim="right">
         <div class="cc-head">HUMAN 진로</div>
         <div class="career-tags">
-          <div class="ctag">AI 서비스 기획자 (PM)</div>
+          <div class="ctag">AI 서비스 기획자</div>
           <div class="ctag">UX 디자이너</div>
-          <div class="ctag">AI 콘텐츠 프로듀서</div>
-          <div class="ctag">헬스케어 기획자</div>
+          <div class="ctag">AI 콘텐츠 제작자</div>
+          <div class="ctag">의료 AI 기획자</div>
           <div class="ctag">AI 스타트업 창업</div>
-          <div class="ctag">AI 윤리·정책 전문가</div>
-          <div class="ctag">메타버스 콘텐츠 기획</div>
+          <div class="ctag">공정한 AI 전문가</div>
         </div>
       </div>
     </div>
@@ -2270,13 +2277,13 @@
       </div>
       <div class="pcard" data-anim="up">
         <div class="pcard-icon">🌍</div>
-        <div class="pcard-title">기술로<br>문제를 푸는</div>
-        <div class="pcard-desc">관심 분야에 AI를 얹어보고 싶은 사람.</div>
+        <div class="pcard-title">좋아하는 분야에<br>AI를 붙이는</div>
+        <div class="pcard-desc">음악·의료·게임·교육 등<br>내 관심사를 확장하고 싶은 사람.</div>
       </div>
       <div class="pcard" data-anim="up">
         <div class="pcard-icon">🔀</div>
-        <div class="pcard-title">이과·문과<br>통합형 인재</div>
-        <div class="pcard-desc">어느 쪽도 딱 아닌 것 같은 융합형.</div>
+        <div class="pcard-title">한쪽으로만<br>정하고 싶지 않은</div>
+        <div class="pcard-desc">문과·이과 경계 없이<br>여러 분야를 섞어보고 싶은 사람.</div>
       </div>
     </div>
 
@@ -2298,7 +2305,7 @@
         <div class="q-num">Q1</div>
         <div class="q-body">
           <div class="q-text">이 전공은 코딩만 잘하면 되는 전공이다. (O / X)</div>
-          <div class="q-ans">X — 코딩은 도구 중 하나, 융합 능력과 도메인 적용이 핵심이에요.</div>
+          <div class="q-ans">X — 코딩은 도구 중 하나예요. 중요한 건 문제를 발견하고 해결하는 힘!</div>
         </div>
         <div class="q-badge">X</div>
       </div>
@@ -2313,7 +2320,7 @@
       <div class="qitem" data-anim="up" onclick="this.classList.toggle('on')">
         <div class="q-num">Q3</div>
         <div class="q-body">
-          <div class="q-text">AI 모델을 직접 만드는 길 vs AI를 사람·사회에 적용하는 길?</div>
+          <div class="q-text">AI를 직접 만드는 길과, AI를 사람·사회에 연결하는 길을 섞어 들을 수 있다.</div>
         </div>
         <div class="q-badge">All</div>
       </div>
@@ -2340,7 +2347,7 @@
     <div class="close-wrap">
       <div class="close-quote" data-anim="up" data-delay="0">
         "AI는 모든 분야의 <span class="hl">언어</span>가 되고 있어요.<br>
-        그 언어를 가장 <span class="hl">넓게 쓰는</span> 전공."
+        그 언어를 가장 <span class="hl">넓게 써보는</span> 전공."
       </div>
       <div class="qa-box" data-anim="scale" data-delay="300">
         <div class="qa-label">Q&A</div>
@@ -2407,8 +2414,13 @@
     }
   });
 
-  // Initial
-  setTimeout(() => animateSlide(0), 500);
+  // Initial: animate whichever slide deck-stage restored from the URL hash.
+  setTimeout(() => {
+    const stage = document.querySelector('deck-stage');
+    const sections = stage ? [...stage.querySelectorAll('section')] : [];
+    const active = sections.findIndex(slide => slide.hasAttribute('data-deck-active'));
+    animateSlide(active >= 0 ? active : 0);
+  }, 500);
 })();
 </script>
 
